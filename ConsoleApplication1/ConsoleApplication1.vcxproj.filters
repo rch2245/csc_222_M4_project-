@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Date Class">
+      <UniqueIdentifier>{8B9A4F1A-C7E5-4B76-9D66-3E42E852F3AB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Parking Simulator">
+      <UniqueIdentifier>{2C8D5E3B-F9A6-4E87-A123-5F63D942A6BC}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="app.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\Date.h">
+      <Filter>Date Class</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkedCar.h">
+      <Filter>Parking Simulator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkingMeter.h">
+      <Filter>Parking Simulator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ParkingTicket.h">
+      <Filter>Parking Simulator</Filter>
+    </ClInclude>
+    <ClInclude Include="..\PoliceOfficer.h">
+      <Filter>Parking Simulator</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="ConsoleApplication1.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="AssemblyInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\Date.cpp">
+      <Filter>Date Class</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkedCar.cpp">
+      <Filter>Parking Simulator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkingMeter.cpp">
+      <Filter>Parking Simulator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\ParkingTicket.cpp">
+      <Filter>Parking Simulator</Filter>
+    </ClCompile>
+    <ClCompile Include="..\PoliceOfficer.cpp">
+      <Filter>Parking Simulator</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="app.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
